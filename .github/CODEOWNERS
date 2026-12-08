@@ -1,0 +1,12 @@
+# Each top-level path has exactly one owner. Later lines override earlier ones.
+# Owners must be GitHub users (personal repo: no teams) with write access.
+# Check after every change:  gh api repos/samhmariam/harbour/codeowners/errors
+
+*                 @samhmariam   # root files: CLAUDE.md, README, lockfiles
+/.github/         @samhmariam   # CODEOWNERS itself, workflows
+/docs/            @samhmariam   # ADRs
+/intent/          @samhmariam
+/apps/            @samhmariam
+/packages/        @samhmariam   # includes collector scope manifest (ADR-0006)
+/evals/           @samhmariam
+/ops/             @samhmariam
